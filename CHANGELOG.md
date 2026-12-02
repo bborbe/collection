@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: update github.com/bborbe/errors to v1.7.1, github.com/bborbe/run to v1.13.0
+
 ## v1.21.9
 
 - chore: remove orphaned section comments left in `.trivyignore` by the stale-ignore sweep
