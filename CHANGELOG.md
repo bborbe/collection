@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## v1.21.10
 
 - chore: update github.com/bborbe/errors to v1.7.1, github.com/bborbe/run to v1.13.0
 
