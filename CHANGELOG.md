@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: update github.com/bborbe/errors to v1.7.5, github.com/bborbe/run to v1.13.3
+
 ## v1.21.12
 
 - chore: update go module dependencies
